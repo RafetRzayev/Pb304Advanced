@@ -1,0 +1,37 @@
+﻿<Window x:Class="OverdraftPractise.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OverdraftPractise"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel Orientation="Horizontal">
+        <GroupBox Header="Main account">
+            <StackPanel Orientation="Vertical">
+                <TextBlock Margin="10">Balance</TextBlock>
+                <TextBox x:Name="txtMainAccountBalance" IsReadOnly="True" Width="120" Margin="10"></TextBox>
+                <TextBlock Margin="10">Deposit</TextBlock>
+                <TextBox x:Name="txtMainAccountDepositAmount" Width="120" Margin="10"></TextBox>
+                <TextBlock Margin="10">Withdraft</TextBlock>
+                <TextBox x:Name="txtWithdraftAmount" Width="120" Margin="10"></TextBox>
+                <Button x:Name="btnMainAccountDeposit" Width="120" Margin="10" Click="btnMainAccountDeposit_Click">Deposit</Button>
+                <Button x:Name="btnMainAccountWithdraft" Width="120" Margin="10" Click="btnMainAccountWithdraft_Click">Withdraw</Button>
+            </StackPanel>
+        </GroupBox>
+
+        <GroupBox Header="Saving account">
+            <StackPanel Orientation="Vertical">
+                <TextBlock Margin="10">Balance</TextBlock>
+                <TextBox x:Name="txtSavingAccountBalance" Width="120" Margin="10"></TextBox>
+                <TextBlock Margin="10">Deposit</TextBlock>
+                <TextBox x:Name="txtSavingAccountDepositAmount" Width="120" Margin="10"></TextBox>
+                <TextBlock Margin="10">Withdraft</TextBlock>
+                <TextBox x:Name="txtSavingAccountWithdraftAmount" Width="120" Margin="10"></TextBox>
+                <Button x:Name="btnSavingAccountDeposit" Width="120" Margin="10" Click="btnSavingAccountDeposit_Click">Deposit</Button>
+                <Button x:Name="btnSavingAccountWithdraft" Width="120" Margin="10" Click="btnSavingAccountWithdraft_Click">Withdraw</Button>
+            </StackPanel>
+        </GroupBox>
+
+    </StackPanel>
+</Window>
